@@ -1,4 +1,6 @@
 # Logs
+.deployment/
+deployment/__pycache__/
 logs
 *.log
 npm-debug.log*
